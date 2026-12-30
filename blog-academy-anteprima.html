@@ -74,6 +74,10 @@ figure.polaroid figcaption{font-family:"Caveat",cursive;font-weight:600;font-siz
 article.card{position:relative;background:var(--card);border-radius:8px;box-shadow:var(--card-shadow);padding:34px 40px 26px;margin:0 0 34px}
 article.card::before{content:"";position:absolute;top:-13px;left:50%;width:104px;height:27px;transform:translateX(-50%) rotate(-1.5deg);background:var(--tape);box-shadow:0 1px 3px rgba(60,50,20,.16)}
 @media(max-width:640px){article.card{padding:28px 20px 20px}}
+.data-gruppo{font-family:"Caveat",cursive;font-weight:700;font-size:clamp(1.9rem,5vw,2.4rem);color:var(--blue-ink);margin:34px 0 22px;line-height:1.05}
+.data-gruppo:first-of-type{margin-top:6px}
+.riga-cat{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.data-articolo{margin:0;color:var(--ink-soft);font-size:.9rem;font-weight:600}
 .cat{display:inline-block;margin:0;color:#fff;font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:3px 12px;border-radius:4px}
 .cat.a{background:var(--terra)} .cat.b{background:var(--olive)} .cat.c{background:var(--slate)}
 article h3{font-family:"Caveat",cursive;font-weight:700;font-size:clamp(2.2rem,6vw,3.1rem);line-height:1.04;margin:10px 0 10px}
@@ -97,7 +101,7 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
 <body>
 <div class="wrap">
   <nav aria-label="Sezioni del blog">
-    <a class="t1" href="#articoli">Oggi · 3 articoli</a>
+    <a class="t1" href="#articoli">Oggi · 6 articoli</a>
     <a class="t2" href="#chi-sono">Chi sono</a>
     <a class="t3" href="#fonti">Fonti</a>
   </nav>
@@ -110,7 +114,7 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
         <h1>Academy,<br>il <mark>bloc-notes</mark><br>dello chef</h1>
         <div class="meta">
           <span class="data">Mercoledì 30 dicembre 2026</span>
-          <span>3 articoli di oggi</span>
+          <span>6 articoli di oggi</span>
           <span>Prof. Cristian Isola Casagrande</span>
         </div>
       </div>
@@ -130,8 +134,39 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       <button type="button" data-filter="mercato" aria-pressed="false">Mercato e sala</button>
     </div>
 
+    <h3 class="data-gruppo">30 dicembre 2026 · pomeriggio</h3>
+
     <article class="card" data-cat="ristorazione">
-      <p class="cat a">Ristorazione · Tendenze 2027</p>
+      <div class="riga-cat"><p class="cat a">Ristorazione · Italia</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
+      <h3>Capodanno al ristorante: 4,7 milioni di clienti, ma la prima regola è la sicurezza</h3>
+      <p>Per la notte di San Silvestro FIPE-Confcom stima 4,7 milioni di italiani al ristorante, in oltre 77.400 locali aperti, con una spesa complessiva di 503,8 milioni di euro, in crescita dell'8,1% rispetto allo scorso anno. La spesa media prevista è di 99 euro per il solo cenone e di 125 euro per chi prosegue con il veglione.</p>
+      <p>Accanto ai numeri, la Federazione richiama però l'attenzione sulla sicurezza, alla vigilia del primo anniversario della tragedia di Crans-Montana. La raccomandazione ai pubblici esercizi è netta: niente candele pirotecniche o altri strumenti di intrattenimento potenzialmente pericolosi, e rispetto scrupoloso di capienza, vie di esodo, allestimenti e preparazione del personale alle emergenze.</p>
+      <p>Sul fronte dell'offerta, nel 71,4% dei ristoranti la serata sarà concentrata sulla cena, mentre il 28,6% proporrà anche musica, spettacoli o serate a tema. Per il brindisi di mezzanotte sono previste 1,4 milioni di bottiglie: nel 62,5% dei locali si servirà esclusivamente spumante italiano.</p>
+      <p class="fonte">Fonte: FIPE-Confcom, «Capodanno, no a candele pirotecniche e intrattenimenti a rischio», 30 dicembre 2026 — <a href="https://www.fipe.it/2026/12/30/comunicazione/capodanno-divertimento-e-sicurezza-per-47-milioni-di-italiani-al-ristorante-con-una-spesa-di-504-milioni-nel-2027-la-sfida-sara-creare-valore-rafforzando-la-competitivita/" target="_blank" rel="noopener">fipe.it</a>. Articolo riscritto in forma originale.</p>
+    </article>
+
+    <article class="card" data-cat="ingredienti">
+      <div class="riga-cat"><p class="cat b">Ingredienti e filiere · Denominazioni</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
+      <h3>Parmesan, Grana, Gorgonzola: negli Stati Uniti una legge riapre la partita dei nomi</h3>
+      <p>Il 23 dicembre 2026 il presidente statunitense Donald Trump ha firmato il Farm Bill, il piano agricolo quinquennale approvato dal Congresso. Per le filiere italiane il punto critico è la sezione 3202, che rafforza il mandato delle autorità americane a negoziare con i Paesi terzi condizioni favorevoli all'uso, da parte dei produttori statunitensi, di termini come Parmesan, Grana, Gorgonzola, Asiago e Fontina, oltre a nomi di vitigni come Barbera e Aglianico.</p>
+      <p>La legge non cancella le tutele DOP e IGP in Europa. Il rischio riguarda i mercati terzi, dove la protezione dei nomi dipende dalle norme locali e dagli accordi commerciali: se in quei Paesi gli stessi termini venissero riconosciuti come nomi comuni, prodotti realizzati altrove potrebbero concorrere con le produzioni certificate europee usando denominazioni molto simili.</p>
+      <p>La posta è rilevante: secondo il Rapporto Ismea-Qualivita 2026, il sistema italiano delle indicazioni geografiche vale 21,3 miliardi di euro alla produzione, con esportazioni DOP e IGP per 12,5 miliardi, di cui circa 2,7 miliardi verso gli Stati Uniti. Il governo italiano e Confagricoltura chiedono ora all'Unione europea di difendere le indicazioni geografiche negli accordi internazionali.</p>
+      <p class="fonte">Fonte: Confagricoltura Cremona, «23 dicembre 2026, Trump firma il Farm Bill», 24 dicembre 2026 — <a href="https://www.liberacr.it/news/ultime-notizie/104085/23-dicembre-2026-trump-firma-il-farm-bill-un-regalo-di-natale-indesiderato-per-le-dop-e-igp-italiane.html" target="_blank" rel="noopener">liberacr.it</a>. Articolo riscritto in forma originale.</p>
+    </article>
+
+    <article class="card" data-cat="ingredienti">
+      <div class="riga-cat"><p class="cat b">Tecniche e innovazione</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
+      <h3>Cioccolato senza cacao e proteine dagli scarti della birra: il food-tech entra in cucina</h3>
+      <p>Si chiama Meal il programma di co-innovazione «Lab to Market» promosso da Joule, la Scuola di Eni per l'Impresa, insieme a Enilive e Accademia Niko Romito. L'obiettivo è portare la ricerca alimentare fuori dal laboratorio: in tre anni, percorsi di sei mesi affiancheranno startup e PMI innovative selezionate con una call internazionale, tra il Gazometro Ostiense di Roma e l'Accademia Niko Romito a Castel di Sangro.</p>
+      <p>Tra le realtà coinvolte, Foreverland Food sviluppa un'alternativa al cioccolato a base di semi d'uva e carruba, con una potenziale riduzione fino al 90% del consumo d'acqua secondo le analisi dell'azienda. Summ Ingredients usa la fermentazione di fave e avena per ottenere un ingrediente umami e cremoso, riducendo sale aggiunto ed esaltatori di sapidità. Onima trasforma il lievito esausto della produzione della birra in una farina proteica, mentre Meala Food lavora a ingredienti vegetali in sostituzione di uova, leganti e stabilizzanti.</p>
+      <p>A tradurre queste innovazioni in applicazioni gastronomiche contribuisce Niko Romito, mentre Enilive mette a disposizione un possibile canale distributivo attraverso circa 600 Enilive Café e gli Enilive Shop nella rete di oltre 4.000 stazioni di servizio in Italia.</p>
+      <p class="fonte">Fonte: Adnkronos via Vivere, «Food-tech, dal laboratorio al mercato: con Meal Eni e Joule ripensano il cibo del futuro», 23 dicembre 2026 — <a href="https://www.vivere.it/2026/12/23/food-tech-dal-laboratorio-al-mercato-con-meal-eni-e-joule-ripensano-il-cibo-del-futuro/237783/" target="_blank" rel="noopener">vivere.it</a>. Articolo riscritto in forma originale.</p>
+    </article>
+
+    <h3 class="data-gruppo">Storico · 30 dicembre 2026</h3>
+
+    <article class="card" data-cat="ristorazione">
+      <div class="riga-cat"><p class="cat a">Ristorazione · Tendenze 2027</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
       <h3>Basta cene di tre ore: nel 2027 vince il sapore, non la scena</h3>
       <p class="sommario">Gli ispettori della Guida Michelin tracciano la rotta del prossimo anno: meno formalità, piatti più essenziali, identità di territorio fino al singolo villaggio.</p>
       <p>Il segnale è chiaro e arriva da chi i ristoranti li visita per mestiere: l'alta cucina sta cambiando pelle. Secondo gli ispettori Michelin, nel 2027 il commensale non vorrà più sedute interminabili con una successione infinita di piatti elaborati. Cresce il <strong>«casual fine dining»</strong>: alta cucina con meno etichetta, più spontaneità e, in diversi casi, il ritorno alla carta al posto del solo menu degustazione obbligato.</p>
@@ -141,7 +176,7 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
     </article>
 
     <article class="card" data-cat="ingredienti">
-      <p class="cat b">Ingredienti e tecniche</p>
+      <div class="riga-cat"><p class="cat b">Ingredienti e tecniche</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
       <h3>Koji e aglio nero: gli ingredienti da conoscere nel 2027</h3>
       <p class="sommario">National Geographic indica dieci tendenze per il nuovo anno. Due parlano direttamente alla cucina professionale: le fermentazioni e le maturazioni lente.</p>
       <p>Tra le dieci tendenze gastronomiche segnalate per il 2027, la prima è il <strong>koji</strong>, la muffa nobile (<em>Aspergillus oryzae</em>) alla base di miso e salsa di soia. La piattaforma di ricerche culinarie Datassential indica perfino il «latte al koji» come bevanda da conoscere nel 2027 e oltre, mentre diversi chef coltivano il proprio koji — anche d'orzo — per frollare le carni o costruire umami nei piatti senza ricorrere a scorciatoie.</p>
@@ -151,7 +186,7 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
     </article>
 
     <article class="card" data-cat="mercato">
-      <p class="cat c">Mercato e sala · Italia</p>
+      <div class="riga-cat"><p class="cat c">Mercato e sala · Italia</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
       <h3>Aperitivo analcolico e vino al calice: cosa ordineranno gli italiani nel 2027</h3>
       <p class="sommario">I dati su ristorazione e consumi in Italia raccontano un cliente nuovo: beve meno alcol, sceglie la cucina regionale e prenota all'ultimo momento.</p>
       <p>Chi lavora in sala lo vede già, i numeri lo confermano: <strong>il 63% degli italiani sceglie già aperitivi analcolici</strong> (dati NielsenIQ pubblicati dal Sole 24 Ore) e la preferenza per il <strong>vino al calice</strong> cresce del 25% tra i 18 e i 24 anni, complici anche le nuove norme sulla guida. Per il ristorante significa una cosa sola: la carta delle bevande «no-low» va costruita con la stessa cura di quella dei vini, non improvvisata.</p>
@@ -167,8 +202,11 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
     </section>
 
     <section class="page" id="fonti" aria-labelledby="fonti-t">
-      <h2 class="blu" id="fonti-t">Fonti di oggi, in ordine di appunto:</h2>
+      <h2 class="blu" id="fonti-t">Fonti, in ordine di appunto:</h2>
       <ol>
+        <li>FIPE-Confcom, «Capodanno, no a candele pirotecniche e intrattenimenti a rischio», 30 dicembre 2026 — <a href="https://www.fipe.it/2026/12/30/comunicazione/capodanno-divertimento-e-sicurezza-per-47-milioni-di-italiani-al-ristorante-con-una-spesa-di-504-milioni-nel-2027-la-sfida-sara-creare-valore-rafforzando-la-competitivita/" target="_blank" rel="noopener">fipe.it</a></li>
+        <li>Confagricoltura Cremona, «23 dicembre 2026, Trump firma il Farm Bill», 24 dicembre 2026 — <a href="https://www.liberacr.it/news/ultime-notizie/104085/23-dicembre-2026-trump-firma-il-farm-bill-un-regalo-di-natale-indesiderato-per-le-dop-e-igp-italiane.html" target="_blank" rel="noopener">liberacr.it</a></li>
+        <li>Adnkronos via Vivere, «Food-tech, dal laboratorio al mercato: con Meal Eni e Joule ripensano il cibo del futuro», 23 dicembre 2026 — <a href="https://www.vivere.it/2026/12/23/food-tech-dal-laboratorio-al-mercato-con-meal-eni-e-joule-ripensano-il-cibo-del-futuro/237783/" target="_blank" rel="noopener">vivere.it</a></li>
         <li>Reporter Gourmet, tendenze Michelin 2027 — <a href="https://reportergourmet.com/it/news/11238-nel-2027-basta-cene-di-piu-di-3-ore-e-piatti-appariscenti-michelin-il-sapore-prima-del-lusso" target="_blank" rel="noopener">reportergourmet.com</a></li>
         <li>National Geographic Italia, «10 tendenze gastronomiche da conoscere nel 2027», 29 dicembre 2026 — <a href="https://www.nationalgeographic.it/tendenze-gastronomiche-2027-nuovi-sapori-ingredienti" target="_blank" rel="noopener">nationalgeographic.it</a></li>
         <li>Bookline, «Tendenze ristorazione e food trend 2027 in Italia» (dati FIPE, Istat, TheFork, NielsenIQ) — <a href="https://bookline.ai/it/blog/tendenze-ristorazione-2027" target="_blank" rel="noopener">bookline.ai</a></li>
@@ -193,6 +231,14 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       var f=b.getAttribute('data-filter');
       cards.forEach(function(c){
         c.classList.toggle('hidden', f!=='all' && c.getAttribute('data-cat')!==f);
+      });
+      document.querySelectorAll('.data-gruppo').forEach(function(h){
+        var el=h.nextElementSibling, any=false;
+        while(el && !el.classList.contains('data-gruppo')){
+          if(el.classList.contains('card') && !el.classList.contains('hidden')) any=true;
+          el=el.nextElementSibling;
+        }
+        h.classList.toggle('hidden', !any);
       });
     });
   });
