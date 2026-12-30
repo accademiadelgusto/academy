@@ -96,25 +96,74 @@ section.page li{margin:.5em 0}
 .firma{font-family:"Caveat",cursive;font-weight:600;font-size:1.7rem;color:var(--blue-ink);margin-top:20px}
 footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:var(--ink-soft);font-size:.93rem}
 :focus-visible{outline:3px solid var(--blue-ink);outline-offset:2px}
+
+nav a.t4{background:var(--slate)} nav a.t5{background:#6b4a5a}
+nav a[aria-current="page"]{filter:brightness(1.1);text-decoration:underline;text-underline-offset:4px}
+.view[hidden]{display:none!important}
+.page-title{font-family:"Caveat",cursive;font-weight:700;font-size:clamp(3rem,7vw,4.4rem);line-height:1;margin:4px 0 10px}
+.page-title:focus,.route-heading:focus{outline:none}
+.page-eyebrow{margin:0;color:var(--terra);font-family:"Caveat",cursive;font-weight:600;font-size:1.55rem;line-height:1.1}
+.page-intro{margin:0 0 26px;color:var(--ink-soft);max-width:44em}
+.back-link{display:inline-block;margin:0 0 22px;font-weight:700;text-decoration:none}
+.back-link:hover{text-decoration:underline;text-underline-offset:3px}
+.archive-month{font-family:"Caveat",cursive;font-weight:700;font-size:2.15rem;color:var(--blue-ink);margin:30px 0 16px;line-height:1.05}
+.archive-list{display:grid;gap:18px}
+.archive-entry{display:block;background:var(--card);border:1.5px dashed #a8b09b;border-radius:8px;box-shadow:var(--card-shadow);padding:24px 28px;color:var(--ink);text-decoration:none}
+.archive-entry:hover,.archive-entry:focus-visible{border-color:var(--terra)}
+.archive-entry-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px}
+.archive-date{font-family:"Caveat",cursive;font-weight:700;font-size:clamp(2rem,5vw,2.6rem);line-height:1.02;color:var(--blue-ink)}
+.archive-count{border:1.5px dashed #8a948c;border-radius:999px;padding:3px 13px;background:rgba(255,255,255,.55);font-size:.92rem;font-weight:700;white-space:nowrap}
+.archive-titles{margin:14px 0 16px;padding-left:1.25em}
+.archive-titles li{margin:.35em 0}
+.archive-open{font-weight:700;color:var(--terra)}
+.archive-callout{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 22px;background:rgba(255,255,255,.48);border:1.5px dashed #a8b09b;border-radius:8px;padding:18px 22px;margin:6px 0 10px}
+.archive-callout p{margin:0;max-width:38em}
+.archive-callout a{font-weight:700;white-space:nowrap}
+.weekly-page{position:relative;background:var(--card);border:2px solid var(--olive);border-radius:8px;box-shadow:var(--card-shadow);padding:34px 40px 28px;margin:0 0 34px}
+.weekly-page::before{content:"";position:absolute;top:-13px;left:50%;width:104px;height:27px;transform:translateX(-50%) rotate(1.2deg);background:var(--tape);box-shadow:0 1px 3px rgba(60,50,20,.16)}
+.weekly-page h2{font-family:"Caveat",cursive;font-weight:700;font-size:clamp(2.7rem,6.5vw,3.8rem);line-height:1.02;margin:8px 0 14px}
+.weekly-page h3{font-family:"Caveat",cursive;font-weight:700;font-size:1.85rem;color:var(--olive);margin:24px 0 6px;line-height:1.05}
+.weekly-page p{margin:.85em 0;max-width:46em}
+.weekly-page ul{margin:.5em 0;padding-left:1.25em}
+.weekly-page li{margin:.4em 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px 34px}
+.glossario dt{font-weight:700;color:var(--olive)}
+.glossario dd{margin:0 0 9px}
+.haccp{background:rgba(180,80,31,.10);border:1.6px solid var(--terra);border-radius:8px;padding:14px 18px;margin:18px 0}
+.haccp strong{color:var(--terra)}
+.percorso{list-style:none;padding:0!important;display:grid;gap:9px}
+.percorso li{border:1.5px dashed #a8b09b;border-radius:8px;padding:9px 14px 9px 42px;position:relative;background:rgba(255,255,255,.42)}
+.percorso li::before{content:"";position:absolute;left:14px;top:14px;width:16px;height:16px;border:2px solid var(--olive);border-radius:4px}
+.fonti-subtitle{font-family:"Caveat",cursive;font-weight:700;font-size:2rem;color:var(--blue-ink);margin:30px 0 6px;line-height:1.05}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+@media(max-width:640px){
+  nav a{padding:8px 12px 10px;font-size:.9rem}
+  .archive-entry{padding:22px 20px}
+  .weekly-page{padding:30px 20px 22px}
+}
 </style>
+<noscript><style>.view[hidden]{display:block!important}</style></noscript>
 </head>
 <body>
 <div class="wrap">
   <nav aria-label="Sezioni del blog">
-    <a class="t1" href="#articoli">Oggi · 6 articoli</a>
-    <a class="t2" href="#chi-sono">Chi sono</a>
-    <a class="t3" href="#fonti">Fonti</a>
+    <a class="t1" href="#oggi" data-nav-route="oggi">Oggi · 3 articoli</a>
+    <a class="t4" href="#storico" data-nav-route="storico">Storico</a>
+    <a class="t2" href="#pagine-settimanali" data-nav-route="pagine-settimanali">Pagine settimanali</a>
+    <a class="t3" href="#chi-sono" data-nav-route="chi-sono">Chi sono</a>
+    <a class="t5" href="#fonti" data-nav-route="fonti">Fonti</a>
   </nav>
 
   <div class="sheet">
   <main>
+    <section class="view" id="view-oggi" data-route="oggi" aria-labelledby="home-title">
     <header>
       <div>
         <p class="kicker">appunti dal pass ✎</p>
-        <h1>Academy,<br>il <mark>bloc-notes</mark><br>dello chef</h1>
+        <h1 id="home-title" class="route-heading" data-route-title tabindex="-1">Academy,<br>il <mark>bloc-notes</mark><br>dello chef</h1>
         <div class="meta">
           <span class="data">Mercoledì 30 dicembre 2026</span>
-          <span>6 articoli di oggi</span>
+          <span>3 notizie più recenti</span>
           <span>Prof. Cristian Isola Casagrande</span>
         </div>
       </div>
@@ -124,7 +173,7 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       </figure>
     </header>
 
-    <h2 class="titolo-sezione" id="articoli">Gli appunti di oggi</h2>
+    <h2 class="titolo-sezione" id="articoli">Le notizie più recenti</h2>
     <p class="sotto">Filtra per argomento.</p>
 
     <div class="filters" role="group" aria-label="Filtra gli articoli per categoria">
@@ -163,7 +212,71 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       <p class="fonte">Fonte: Adnkronos via Vivere, «Food-tech, dal laboratorio al mercato: con Meal Eni e Joule ripensano il cibo del futuro», 23 dicembre 2026 — <a href="https://www.vivere.it/2026/12/23/food-tech-dal-laboratorio-al-mercato-con-meal-eni-e-joule-ripensano-il-cibo-del-futuro/237783/" target="_blank" rel="noopener">vivere.it</a>. Articolo riscritto in forma originale.</p>
     </article>
 
-    <h3 class="data-gruppo">Storico · 30 dicembre 2026</h3>
+    <div class="archive-callout">
+      <p><strong>Pagina del giorno:</strong> le 6 notizie del 30 dicembre 2026 sono raccolte nello Storico.</p>
+      <a href="#giorno-2026-12-30">Apri il 30 dicembre 2026 →</a>
+    </div>
+    </section>
+
+    <section class="view" id="view-storico" data-route="storico" aria-labelledby="storico-title" hidden>
+      <p class="page-eyebrow">archivio delle notizie</p>
+      <h2 class="page-title route-heading" id="storico-title" data-route-title tabindex="-1">Storico</h2>
+      <p class="page-intro">Una pagina per ogni giornata di notizie. Scegli una data per leggere tutti gli articoli pubblicati quel giorno.</p>
+      <h3 class="archive-month">Dicembre 2026</h3>
+      <div class="archive-list">
+        <a class="archive-entry" href="#giorno-2026-12-30">
+          <span class="archive-entry-top">
+            <span class="archive-date">Mercoledì 30 dicembre 2026</span>
+            <span class="archive-count">6 articoli</span>
+          </span>
+          <ul class="archive-titles">
+            <li>Capodanno al ristorante: 4,7 milioni di clienti, ma la prima regola è la sicurezza</li>
+            <li>Parmesan, Grana, Gorgonzola: negli Stati Uniti una legge riapre la partita dei nomi</li>
+            <li>Cioccolato senza cacao e proteine dagli scarti della birra: il food-tech entra in cucina</li>
+            <li>Basta cene di tre ore: nel 2027 vince il sapore, non la scena</li>
+            <li>Koji e aglio nero: gli ingredienti da conoscere nel 2027</li>
+            <li>Aperitivo analcolico e vino al calice: cosa ordineranno gli italiani nel 2027</li>
+          </ul>
+          <span class="archive-open">Apri la pagina del giorno →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="view" id="view-giorno-2026-12-30" data-route="giorno-2026-12-30" aria-labelledby="giorno-title" hidden>
+      <a class="back-link" href="#storico">← Torna allo Storico</a>
+      <p class="page-eyebrow">pagina del giorno</p>
+      <h2 class="page-title route-heading" id="giorno-title" data-route-title tabindex="-1">30 dicembre 2026</h2>
+      <p class="page-intro">Tutte le notizie pubblicate in questa giornata: prima l'edizione del pomeriggio, poi gli articoli della prima edizione.</p>
+      <h3 class="data-gruppo">Pomeriggio</h3>
+
+    <article class="card" data-cat="ristorazione">
+      <div class="riga-cat"><p class="cat a">Ristorazione · Italia</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
+      <h3>Capodanno al ristorante: 4,7 milioni di clienti, ma la prima regola è la sicurezza</h3>
+      <p>Per la notte di San Silvestro FIPE-Confcom stima 4,7 milioni di italiani al ristorante, in oltre 77.400 locali aperti, con una spesa complessiva di 503,8 milioni di euro, in crescita dell'8,1% rispetto allo scorso anno. La spesa media prevista è di 99 euro per il solo cenone e di 125 euro per chi prosegue con il veglione.</p>
+      <p>Accanto ai numeri, la Federazione richiama però l'attenzione sulla sicurezza, alla vigilia del primo anniversario della tragedia di Crans-Montana. La raccomandazione ai pubblici esercizi è netta: niente candele pirotecniche o altri strumenti di intrattenimento potenzialmente pericolosi, e rispetto scrupoloso di capienza, vie di esodo, allestimenti e preparazione del personale alle emergenze.</p>
+      <p>Sul fronte dell'offerta, nel 71,4% dei ristoranti la serata sarà concentrata sulla cena, mentre il 28,6% proporrà anche musica, spettacoli o serate a tema. Per il brindisi di mezzanotte sono previste 1,4 milioni di bottiglie: nel 62,5% dei locali si servirà esclusivamente spumante italiano.</p>
+      <p class="fonte">Fonte: FIPE-Confcom, «Capodanno, no a candele pirotecniche e intrattenimenti a rischio», 30 dicembre 2026 — <a href="https://www.fipe.it/2026/12/30/comunicazione/capodanno-divertimento-e-sicurezza-per-47-milioni-di-italiani-al-ristorante-con-una-spesa-di-504-milioni-nel-2027-la-sfida-sara-creare-valore-rafforzando-la-competitivita/" target="_blank" rel="noopener">fipe.it</a>. Articolo riscritto in forma originale.</p>
+    </article>
+
+    <article class="card" data-cat="ingredienti">
+      <div class="riga-cat"><p class="cat b">Ingredienti e filiere · Denominazioni</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
+      <h3>Parmesan, Grana, Gorgonzola: negli Stati Uniti una legge riapre la partita dei nomi</h3>
+      <p>Il 23 dicembre 2026 il presidente statunitense Donald Trump ha firmato il Farm Bill, il piano agricolo quinquennale approvato dal Congresso. Per le filiere italiane il punto critico è la sezione 3202, che rafforza il mandato delle autorità americane a negoziare con i Paesi terzi condizioni favorevoli all'uso, da parte dei produttori statunitensi, di termini come Parmesan, Grana, Gorgonzola, Asiago e Fontina, oltre a nomi di vitigni come Barbera e Aglianico.</p>
+      <p>La legge non cancella le tutele DOP e IGP in Europa. Il rischio riguarda i mercati terzi, dove la protezione dei nomi dipende dalle norme locali e dagli accordi commerciali: se in quei Paesi gli stessi termini venissero riconosciuti come nomi comuni, prodotti realizzati altrove potrebbero concorrere con le produzioni certificate europee usando denominazioni molto simili.</p>
+      <p>La posta è rilevante: secondo il Rapporto Ismea-Qualivita 2026, il sistema italiano delle indicazioni geografiche vale 21,3 miliardi di euro alla produzione, con esportazioni DOP e IGP per 12,5 miliardi, di cui circa 2,7 miliardi verso gli Stati Uniti. Il governo italiano e Confagricoltura chiedono ora all'Unione europea di difendere le indicazioni geografiche negli accordi internazionali.</p>
+      <p class="fonte">Fonte: Confagricoltura Cremona, «23 dicembre 2026, Trump firma il Farm Bill», 24 dicembre 2026 — <a href="https://www.liberacr.it/news/ultime-notizie/104085/23-dicembre-2026-trump-firma-il-farm-bill-un-regalo-di-natale-indesiderato-per-le-dop-e-igp-italiane.html" target="_blank" rel="noopener">liberacr.it</a>. Articolo riscritto in forma originale.</p>
+    </article>
+
+    <article class="card" data-cat="ingredienti">
+      <div class="riga-cat"><p class="cat b">Tecniche e innovazione</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
+      <h3>Cioccolato senza cacao e proteine dagli scarti della birra: il food-tech entra in cucina</h3>
+      <p>Si chiama Meal il programma di co-innovazione «Lab to Market» promosso da Joule, la Scuola di Eni per l'Impresa, insieme a Enilive e Accademia Niko Romito. L'obiettivo è portare la ricerca alimentare fuori dal laboratorio: in tre anni, percorsi di sei mesi affiancheranno startup e PMI innovative selezionate con una call internazionale, tra il Gazometro Ostiense di Roma e l'Accademia Niko Romito a Castel di Sangro.</p>
+      <p>Tra le realtà coinvolte, Foreverland Food sviluppa un'alternativa al cioccolato a base di semi d'uva e carruba, con una potenziale riduzione fino al 90% del consumo d'acqua secondo le analisi dell'azienda. Summ Ingredients usa la fermentazione di fave e avena per ottenere un ingrediente umami e cremoso, riducendo sale aggiunto ed esaltatori di sapidità. Onima trasforma il lievito esausto della produzione della birra in una farina proteica, mentre Meala Food lavora a ingredienti vegetali in sostituzione di uova, leganti e stabilizzanti.</p>
+      <p>A tradurre queste innovazioni in applicazioni gastronomiche contribuisce Niko Romito, mentre Enilive mette a disposizione un possibile canale distributivo attraverso circa 600 Enilive Café e gli Enilive Shop nella rete di oltre 4.000 stazioni di servizio in Italia.</p>
+      <p class="fonte">Fonte: Adnkronos via Vivere, «Food-tech, dal laboratorio al mercato: con Meal Eni e Joule ripensano il cibo del futuro», 23 dicembre 2026 — <a href="https://www.vivere.it/2026/12/23/food-tech-dal-laboratorio-al-mercato-con-meal-eni-e-joule-ripensano-il-cibo-del-futuro/237783/" target="_blank" rel="noopener">vivere.it</a>. Articolo riscritto in forma originale.</p>
+    </article>
+
+      <h3 class="data-gruppo">Prima edizione</h3>
 
     <article class="card" data-cat="ristorazione">
       <div class="riga-cat"><p class="cat a">Ristorazione · Tendenze 2027</p><p class="data-articolo"><time datetime="2026-12-30">30 dicembre 2026</time></p></div>
@@ -195,14 +308,86 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       <p class="fonte">Fonte: Bookline, «Tendenze ristorazione e food trend 2027 in Italia» (dati FIPE, Istat, TheFork, NielsenIQ) — <a href="https://bookline.ai/it/blog/tendenze-ristorazione-2027" target="_blank" rel="noopener">bookline.ai</a>. Articolo riscritto in forma originale.</p>
     </article>
 
-    <section class="page" id="chi-sono" aria-labelledby="chi-sono-t">
-      <h2 id="chi-sono-t">Chi sono</h2>
+    </section>
+
+    <section class="view" id="view-pagine-settimanali" data-route="pagine-settimanali" aria-labelledby="pagine-settimanali-title" hidden>
+      <p class="page-eyebrow">approfondimenti enogastronomici</p>
+      <h2 class="page-title route-heading" id="pagine-settimanali-title" data-route-title tabindex="-1">Pagine settimanali</h2>
+      <p class="page-intro">Una pagina di approfondimento per ogni settimana. Scegli una settimana per aprirla.</p>
+      <h3 class="archive-month">Dicembre 2026</h3>
+      <div class="archive-list">
+        <a class="archive-entry" href="#settimana-2026-12-30">
+          <span class="archive-entry-top">
+            <span class="archive-date">Settimana del 30 dicembre 2026</span>
+            <span class="archive-count">1 pagina</span>
+          </span>
+          <ul class="archive-titles">
+            <li><strong>Fermentazioni in cucina: dal koji alla salamoia</strong></li>
+            <li>Obiettivi, glossario, esercizio di laboratorio, avviso HACCP e domande di verifica</li>
+          </ul>
+          <span class="archive-open">Apri la pagina della settimana →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="view" id="view-settimana-2026-12-30" data-route="settimana-2026-12-30" aria-labelledby="settimana-title" hidden>
+      <a class="back-link" href="#pagine-settimanali">← Torna alle Pagine settimanali</a>
+      <article class="weekly-page">
+        <p class="page-eyebrow">pagina settimanale · settimana del 30 dicembre 2026</p>
+        <h2 class="route-heading" id="settimana-title" data-route-title tabindex="-1">Fermentazioni in cucina: dal koji alla salamoia</h2>
+        <p>Perché proprio adesso? Perché le tendenze 2027 — dal koji di National Geographic alle «fermentazioni e sapori complessi» indicate tra le nuove visioni in cucina — dicono che <strong>il tempo è diventato un ingrediente</strong>. Koji, miso, verdure fermentate, salamoie, aceti artigianali e maturazioni controllate non sono più curiosità da ristorante stellato: sono strumenti di lavoro. Questa settimana li affrontiamo come si deve: scienza, sicurezza, pratica.</p>
+
+        <div class="grid2">
+          <div>
+            <h3>Obiettivi</h3>
+            <ul>
+              <li>Spiegare cos'è una fermentazione e distinguere <b>lattica, acetica e alcolica</b>.</li>
+              <li>Descrivere il ruolo del <b>koji</b> (<em>Aspergillus oryzae</em>) e degli enzimi che produce.</li>
+              <li>Impostare una <b>salamoia</b> con percentuale di sale corretta e calcolarla sul peso totale.</li>
+              <li>Riconoscere i <b>punti critici HACCP</b> di un fermentato: igiene, temperatura, pH, tracciabilità.</li>
+            </ul>
+            <h3>Glossario minimo</h3>
+            <dl class="glossario">
+              <dt>Umami</dt><dd>Il quinto gusto, legato al glutammato: le fermentazioni lo amplificano naturalmente.</dd>
+              <dt>Salamoia</dt><dd>Acqua e sale in percentuale controllata (in genere 2–3% per le verdure): seleziona i batteri «buoni».</dd>
+              <dt>pH</dt><dd>Misura dell'acidità: sotto 4,6 la maggior parte dei patogeni non si sviluppa. Si misura, non si indovina.</dd>
+              <dt>Koji</dt><dd>Cereale inoculato con <em>Aspergillus oryzae</em>: produce enzimi che trasformano amidi e proteine.</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Esercizio di laboratorio</h3>
+            <p><b>Verdure in salamoia, in sicurezza.</b> In coppia: 500 g di verdure di stagione, salamoia al 2,5% calcolata sul peso totale (verdure + acqua). Barattolo sanificato, verdure sempre sommerse, etichetta con data, ingredienti e allergeni. Osservazione giornaliera per una settimana: bollicine, profumo, pH con cartina o pH-metro. Scheda di registrazione firmata a ogni controllo.</p>
+            <div class="haccp"><strong>⚠ HACCP — non negoziabile:</strong> mani e superfici sanificate, materie prime tracciate, niente assaggi «a occhio» prima del controllo pH, scarto immediato in caso di muffe colorate, odori putridi o contenitore gonfio. La fermentazione è microbiologia applicata: si governa, non si subisce.</div>
+            <h3>Domande di verifica</h3>
+            <ul>
+              <li>Perché il sale «seleziona» i microrganismi invece di eliminarli tutti?</li>
+              <li>Un fermentato ha pH 5,2 dopo 7 giorni: cosa fai, e perché?</li>
+              <li>Collega koji e aglio nero: in entrambi i casi, che ruolo giocano tempo e temperatura?</li>
+              <li>Progetta un piatto «circolare» che usi un fermentato per valorizzare uno scarto di cucina.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Percorso di lavoro</h3>
+        <ul class="percorso">
+          <li>Leggere i tre articoli della prima edizione e saper citare le fonti</li>
+          <li>Calcolare una salamoia al 2,5% sul peso totale</li>
+          <li>Compilare la scheda HACCP del fermentato</li>
+          <li>Rispondere alle quattro domande di verifica</li>
+        </ul>
+        <p class="fonte">Fonti della pagina: Le Marche a Tavola, «L'anno che verrà, nuove visioni in cucina» — <a href="https://www.lemarcheatavola.com/lanno-che-verra-nuove-visioni-in-cucina/" target="_blank" rel="noopener">lemarcheatavola.com</a>; National Geographic Italia, tendenze 2027 — <a href="https://www.nationalgeographic.it/tendenze-gastronomiche-2027-nuovi-sapori-ingredienti" target="_blank" rel="noopener">nationalgeographic.it</a>; IIS Galilei–Di Rocco, percorso «Health Food 4.0» 4+2 alberghiero — <a href="https://www.iisgalileidirocco.edu.it/pagine/42-health-food-40-alberghiero" target="_blank" rel="noopener">iisgalileidirocco.edu.it</a>.</p>
+      </article>
+      <a class="back-link" href="#pagine-settimanali">← Torna alle Pagine settimanali</a>
+    </section>
+
+    <section class="view page" id="view-chi-sono" data-route="chi-sono" aria-labelledby="chi-sono-t" hidden>
+      <h2 class="route-heading" id="chi-sono-t" data-route-title tabindex="-1">Chi sono</h2>
       <p>Sono Cristian Isola Casagrande, docente di enogastronomia e cucina. In questo blog raccolgo ogni giorno le notizie più interessanti dal mondo della ristorazione, degli ingredienti e delle tecniche, riscritte con parole mie e sempre con la fonte citata.</p>
       <p class="firma">Prof. Cristian Isola Casagrande</p>
     </section>
 
-    <section class="page" id="fonti" aria-labelledby="fonti-t">
-      <h2 class="blu" id="fonti-t">Fonti, in ordine di appunto:</h2>
+    <section class="view page" id="view-fonti" data-route="fonti" aria-labelledby="fonti-t" hidden>
+      <h2 class="blu route-heading" id="fonti-t" data-route-title tabindex="-1">Fonti, in ordine di appunto:</h2>
       <ol>
         <li>FIPE-Confcom, «Capodanno, no a candele pirotecniche e intrattenimenti a rischio», 30 dicembre 2026 — <a href="https://www.fipe.it/2026/12/30/comunicazione/capodanno-divertimento-e-sicurezza-per-47-milioni-di-italiani-al-ristorante-con-una-spesa-di-504-milioni-nel-2027-la-sfida-sara-creare-valore-rafforzando-la-competitivita/" target="_blank" rel="noopener">fipe.it</a></li>
         <li>Confagricoltura Cremona, «23 dicembre 2026, Trump firma il Farm Bill», 24 dicembre 2026 — <a href="https://www.liberacr.it/news/ultime-notizie/104085/23-dicembre-2026-trump-firma-il-farm-bill-un-regalo-di-natale-indesiderato-per-le-dop-e-igp-italiane.html" target="_blank" rel="noopener">liberacr.it</a></li>
@@ -210,6 +395,12 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
         <li>Reporter Gourmet, tendenze Michelin 2027 — <a href="https://reportergourmet.com/it/news/11238-nel-2027-basta-cene-di-piu-di-3-ore-e-piatti-appariscenti-michelin-il-sapore-prima-del-lusso" target="_blank" rel="noopener">reportergourmet.com</a></li>
         <li>National Geographic Italia, «10 tendenze gastronomiche da conoscere nel 2027», 29 dicembre 2026 — <a href="https://www.nationalgeographic.it/tendenze-gastronomiche-2027-nuovi-sapori-ingredienti" target="_blank" rel="noopener">nationalgeographic.it</a></li>
         <li>Bookline, «Tendenze ristorazione e food trend 2027 in Italia» (dati FIPE, Istat, TheFork, NielsenIQ) — <a href="https://bookline.ai/it/blog/tendenze-ristorazione-2027" target="_blank" rel="noopener">bookline.ai</a></li>
+      </ol>
+      <h3 class="fonti-subtitle">Pagine settimanali</h3>
+      <ol>
+        <li>Le Marche a Tavola, «L'anno che verrà, nuove visioni in cucina» — <a href="https://www.lemarcheatavola.com/lanno-che-verra-nuove-visioni-in-cucina/" target="_blank" rel="noopener">lemarcheatavola.com</a></li>
+        <li>National Geographic Italia, «10 tendenze gastronomiche da conoscere nel 2027», 29 dicembre 2026 — <a href="https://www.nationalgeographic.it/tendenze-gastronomiche-2027-nuovi-sapori-ingredienti" target="_blank" rel="noopener">nationalgeographic.it</a></li>
+        <li>IIS Galilei–Di Rocco, percorso «Health Food 4.0» 4+2 alberghiero — <a href="https://www.iisgalileidirocco.edu.it/pagine/42-health-food-40-alberghiero" target="_blank" rel="noopener">iisgalileidirocco.edu.it</a></li>
       </ol>
       <p>Ogni articolo è riscritto in forma originale e rimanda alla fonte con link diretto.</p>
     </section>
@@ -222,8 +413,55 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
 </div>
 <script>
 (function(){
-  var btns=document.querySelectorAll('.filters button');
-  var cards=document.querySelectorAll('article.card');
+  var views=document.querySelectorAll('.view[data-route]');
+  var navLinks=document.querySelectorAll('[data-nav-route]');
+  var titles={
+    'oggi':'Blog Academy',
+    'storico':'Storico · Blog Academy',
+    'giorno-2026-12-30':'30 dicembre 2026 · Blog Academy',
+    'pagine-settimanali':'Pagine settimanali · Blog Academy',
+    'settimana-2026-12-30':'Fermentazioni in cucina · Blog Academy',
+    'chi-sono':'Chi sono · Blog Academy',
+    'fonti':'Fonti · Blog Academy'
+  };
+  function activeNav(route){
+    if(route.indexOf('giorno-')===0) return 'storico';
+    if(route.indexOf('settimana-')===0) return 'pagine-settimanali';
+    return route;
+  }
+  function showRoute(moveFocus){
+    var route=window.location.hash.replace(/^#/,'')||'oggi';
+    var current=null;
+    views.forEach(function(view){
+      var isCurrent=view.getAttribute('data-route')===route;
+      view.hidden=!isCurrent;
+      if(isCurrent) current=view;
+    });
+    if(!current){
+      route='oggi';
+      views.forEach(function(view){view.hidden=view.getAttribute('data-route')!=='oggi';});
+      current=document.getElementById('view-oggi');
+    }
+    var navRoute=activeNav(route);
+    navLinks.forEach(function(link){
+      if(link.getAttribute('data-nav-route')===navRoute){
+        link.setAttribute('aria-current','page');
+      }else{
+        link.removeAttribute('aria-current');
+      }
+    });
+    document.title=titles[route]||'Blog Academy';
+    if(moveFocus){
+      var heading=current.querySelector('[data-route-title]');
+      if(heading) heading.focus({preventScroll:true});
+      window.scrollTo(0,0);
+    }
+  }
+  window.addEventListener('hashchange',function(){showRoute(true);});
+  showRoute(false);
+
+  var btns=document.querySelectorAll('#view-oggi .filters button');
+  var cards=document.querySelectorAll('#view-oggi article.card');
   btns.forEach(function(b){
     b.addEventListener('click',function(){
       btns.forEach(function(x){x.setAttribute('aria-pressed','false')});
@@ -231,14 +469,6 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       var f=b.getAttribute('data-filter');
       cards.forEach(function(c){
         c.classList.toggle('hidden', f!=='all' && c.getAttribute('data-cat')!==f);
-      });
-      document.querySelectorAll('.data-gruppo').forEach(function(h){
-        var el=h.nextElementSibling, any=false;
-        while(el && !el.classList.contains('data-gruppo')){
-          if(el.classList.contains('card') && !el.classList.contains('hidden')) any=true;
-          el=el.nextElementSibling;
-        }
-        h.classList.toggle('hidden', !any);
       });
     });
   });
