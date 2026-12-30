@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>Blog Academy — anteprima</title>
+<title>Blog Academy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
@@ -34,7 +34,7 @@ nav{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px;position:relative;z-index
 nav a{color:#fff;text-decoration:none;font-weight:700;font-size:.98rem;padding:10px 20px 12px;border-radius:10px 10px 0 0;box-shadow:inset 0 -6px 10px rgba(0,0,0,.14)}
 nav a:hover,nav a:focus-visible{filter:brightness(1.1)}
 nav a.t1{background:var(--terra)} nav a.t2{background:var(--olive)}
-nav a.t3{background:var(--mustard)} nav a.t4{background:var(--slate)}
+nav a.t3{background:var(--mustard)}
 .sheet{
   position:relative;border-radius:12px;box-shadow:var(--shadow);
   background:repeating-linear-gradient(transparent 0 31px, var(--rule) 31px 32px),var(--paper);
@@ -58,7 +58,6 @@ header{display:grid;grid-template-columns:1.08fr .92fr;gap:38px;align-items:star
 .kicker{margin:2px 0 8px;color:var(--terra);font-family:"Source Serif 4",Georgia,serif;font-size:1.12rem}
 h1{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(2.6rem,6.5vw,4.1rem);line-height:1.06;margin:0 0 16px;letter-spacing:-.01em}
 h1 mark{background:linear-gradient(transparent 54%,#f4da8f 54% 93%,transparent 93%);color:inherit;padding:0 .06em}
-.lede{font-family:"Source Serif 4",Georgia,serif;font-size:1.18rem;line-height:1.55;margin:0;max-width:30em}
 .meta{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 0}
 .meta span{border:1.5px dashed #8a948c;border-radius:999px;padding:4px 15px;background:rgba(255,255,255,.45);font-size:.95rem;font-weight:600}
 .meta .data{color:var(--terra);font-weight:700}
@@ -66,11 +65,6 @@ figure.polaroid{margin:6px 0 0;background:#fff;padding:12px 12px 6px;position:re
 figure.polaroid::before{content:"";position:absolute;top:-14px;left:50%;width:118px;height:30px;transform:translateX(-50%) rotate(-2deg);background:var(--tape);box-shadow:0 1px 3px rgba(60,50,20,.18);z-index:1}
 figure.polaroid img{display:block;width:100%;height:auto}
 figure.polaroid figcaption{font-family:"Source Serif 4",Georgia,serif;font-size:1.05rem;text-align:center;padding:12px 10px 10px;line-height:1.45}
-.come{border:1.5px solid #5b6b7a;border-radius:10px;background:rgba(255,255,255,.42);padding:24px 30px 18px;margin:44px 0 8px}
-.come h2{font-family:"Source Serif 4",Georgia,serif;color:var(--blue-ink);font-size:1.65rem;margin:0 0 10px}
-.come ol{margin:0;padding-left:1.35em}
-.come li{margin:.45em 0}
-.come .rosso{color:var(--terra);font-weight:700}
 .titolo-sezione{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(2rem,5vw,2.7rem);margin:40px 0 2px;line-height:1.12}
 .sotto{margin:0;color:var(--ink-soft)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 30px}
@@ -79,14 +73,13 @@ figure.polaroid figcaption{font-family:"Source Serif 4",Georgia,serif;font-size:
 .filters button[aria-pressed="true"]{background:var(--ink);color:#fdf6e0}
 article.card{position:relative;background:var(--card);border-radius:8px;box-shadow:var(--card-shadow);padding:34px 40px 26px;margin:0 0 34px}
 article.card::before{content:"";position:absolute;top:-13px;left:50%;width:104px;height:27px;transform:translateX(-50%) rotate(-1.5deg);background:var(--tape);box-shadow:0 1px 3px rgba(60,50,20,.16)}
-@media(max-width:640px){article.card{padding:28px 20px 20px}.come{padding:20px 18px 14px}}
+@media(max-width:640px){article.card{padding:28px 20px 20px}}
 .cat{display:inline-block;margin:0;color:#fff;font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:3px 12px;border-radius:4px}
 .cat.a{background:var(--terra)} .cat.b{background:var(--olive)} .cat.c{background:var(--slate)}
 article h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(1.65rem,4.5vw,2.3rem);line-height:1.16;margin:12px 0 10px;letter-spacing:-.01em}
 .sommario{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:1.06rem;color:var(--ink-soft);margin:0 0 6px}
 article p{margin:.85em 0;max-width:46em}
 article strong{color:var(--terra)}
-.nota{border-left:3px solid var(--blue-ink);padding:2px 0 2px 16px;margin:20px 0 6px;font-family:"Source Serif 4",Georgia,serif;font-size:1.04rem;color:var(--blue-ink)}
 .fonte{font-size:.92rem;border-top:1.5px dashed #b9bfae;padding-top:12px;margin-top:18px;color:var(--ink-soft)}
 .fonte a{font-weight:700;overflow-wrap:anywhere}
 .hidden{display:none!important}
@@ -106,17 +99,15 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
   <nav aria-label="Sezioni del blog">
     <a class="t1" href="#articoli">Oggi · 3 articoli</a>
     <a class="t2" href="#chi-sono">Chi sono</a>
-    <a class="t3" href="#come-funziona">Come funziona</a>
-    <a class="t4" href="#fonti">Fonti</a>
+    <a class="t3" href="#fonti">Fonti</a>
   </nav>
 
   <div class="sheet">
   <main>
     <header>
       <div>
-        <p class="kicker">appunti dal pass — anteprima da approvare ✎</p>
+        <p class="kicker">appunti dal pass ✎</p>
         <h1>Academy,<br>il <mark>bloc-notes</mark><br>dello chef</h1>
-        <p class="lede">Tre articoli al giorno, scelti online, riscritti con parole nostre e con la fonte sempre citata.</p>
         <div class="meta">
           <span class="data">Mercoledì 30 dicembre 2026</span>
           <span>3 articoli di oggi</span>
@@ -129,18 +120,8 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       </figure>
     </header>
 
-    <section class="come" id="come-funziona" aria-labelledby="come-t">
-      <h2 id="come-t">Come funzionerà, in pratica</h2>
-      <ol>
-        <li><strong>Ogni mattina</strong> cerco online le notizie enogastronomiche più interessanti e ne scelgo <strong>3</strong>.</li>
-        <li>Le <strong>riscrivo</strong> in forma originale, con una nota da docente, e cito sempre la <strong>fonte</strong> con il link all'articolo di partenza.</li>
-        <li><strong>Lei approva</strong> le bozze: <span class="rosso">niente viene pubblicato senza il Suo sì</span>.</li>
-        <li>Dopo l'approvazione pubblico sul blog GitHub <strong>accademiadelgusto/academy</strong> (GitHub Pages). Questa pagina è l'<strong>anteprima grafica</strong>: il repository non è ancora stato creato.</li>
-      </ol>
-    </section>
-
     <h2 class="titolo-sezione" id="articoli">Gli appunti di oggi</h2>
-    <p class="sotto">Tre notizie riscritte per il blog. Tocchi una linguetta per filtrare per argomento.</p>
+    <p class="sotto">Filtra per argomento.</p>
 
     <div class="filters" role="group" aria-label="Filtra gli articoli per categoria">
       <button type="button" data-filter="all" aria-pressed="true">Tutti</button>
@@ -156,7 +137,6 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       <p>Il segnale è chiaro e arriva da chi i ristoranti li visita per mestiere: l'alta cucina sta cambiando pelle. Secondo gli ispettori Michelin, nel 2027 il commensale non vorrà più sedute interminabili con una successione infinita di piatti elaborati. Cresce il <strong>«casual fine dining»</strong>: alta cucina con meno etichetta, più spontaneità e, in diversi casi, il ritorno alla carta al posto del solo menu degustazione obbligato.</p>
       <p>Secondo cambiamento: <strong>il sapore prima dell'estetica</strong>. Gocce di purea, gel decorativi e micro-erbe messe solo per fare scena sono destinati a sparire. L'impiattamento si fa essenziale, lascia parlare colori e forme naturali della materia prima — e c'è anche una ragione tecnica: troppe manipolazioni raffreddano il piatto e rovinano le consistenze.</p>
       <p>Poi la <strong>cucina iperregionale</strong>: non basta più dire «cucina regionale», si scende fino alla provincia, alla vallata, al villaggio, perché in un panorama appiattito sui cliché internazionali l'identità è l'unica vera arma per distinguersi. Completano il quadro sapori più estremi (acidità spinte, note amare, salato che entra in pasticceria), il ritorno del fuoco e dell'abilità manuale, il piatto come autobiografia dello chef e l'esodo dalle capitali verso la provincia.</p>
-      <p class="nota"><b>Nota del docente:</b> è la direzione che in laboratorio chiamiamo «togliere, non aggiungere». Se un elemento nel piatto non si mangia con gusto, è decorazione — e la decorazione si raffredda.</p>
       <p class="fonte">Fonte: Reporter Gourmet, «Nel 2027 basta cene di più di 3 ore e piatti appariscenti. Michelin: il sapore prima del lusso» — <a href="https://reportergourmet.com/it/news/11238-nel-2027-basta-cene-di-piu-di-3-ore-e-piatti-appariscenti-michelin-il-sapore-prima-del-lusso" target="_blank" rel="noopener">reportergourmet.com</a>. Articolo riscritto in forma originale.</p>
     </article>
 
@@ -167,7 +147,6 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       <p>Tra le dieci tendenze gastronomiche segnalate per il 2027, la prima è il <strong>koji</strong>, la muffa nobile (<em>Aspergillus oryzae</em>) alla base di miso e salsa di soia. La piattaforma di ricerche culinarie Datassential indica perfino il «latte al koji» come bevanda da conoscere nel 2027 e oltre, mentre diversi chef coltivano il proprio koji — anche d'orzo — per frollare le carni o costruire umami nei piatti senza ricorrere a scorciatoie.</p>
       <p>Altro ingrediente in forte ascesa è l'<strong>aglio nero</strong>: bulbi interi maturati lentamente finché diventano scuri, morbidi e dal sapore dolce-salato, quasi balsamico. Lo chef Yotam Ottolenghi lo usa con il burro bruciato sui cavoletti di Bruxelles e in marinata per le costine di manzo; in Spagna è arrivato perfino dentro un formaggio Zamorano.</p>
       <p>Il filo comune è evidente: <strong>tempo e trasformazione</strong>. Fermentare, maturare, chiarificare (tra le tendenze c'è anche il caffè chiarificato, tecnica presa in prestito dai bartender) significa progettare il sapore giorni prima del servizio. È un cambio di mentalità prima ancora che di ingredienti — e riguarda da vicino la formazione di chi lavorerà in cucina.</p>
-      <p class="nota"><b>Nota del docente:</b> koji e aglio nero non sono «mode da Instagram». Sono biochimica applicata: enzimi, Maillard lenta, controllo di temperatura e umidità. Perfetti da studiare, con metodo.</p>
       <p class="fonte">Fonte: National Geographic Italia, «10 tendenze gastronomiche da conoscere nel 2027», 29 dicembre 2026 — <a href="https://www.nationalgeographic.it/tendenze-gastronomiche-2027-nuovi-sapori-ingredienti" target="_blank" rel="noopener">nationalgeographic.it</a>. Articolo riscritto in forma originale.</p>
     </article>
 
@@ -178,7 +157,6 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
       <p>Chi lavora in sala lo vede già, i numeri lo confermano: <strong>il 63% degli italiani sceglie già aperitivi analcolici</strong> (dati NielsenIQ pubblicati dal Sole 24 Ore) e la preferenza per il <strong>vino al calice</strong> cresce del 25% tra i 18 e i 24 anni, complici anche le nuove norme sulla guida. Per il ristorante significa una cosa sola: la carta delle bevande «no-low» va costruita con la stessa cura di quella dei vini, non improvvisata.</p>
       <p>Sul fronte cucina, cresce la <strong>cucina regionale</strong>: su TheFork le prenotazioni di cucina pugliese sono salite del 32%, quelle di cucina veneziana del 28% e di toscana del 20%. Tornano le osterie, in versione contemporanea, e la pizza contemporanea continua a espandersi, con 824 pizzerie nella guida 2027.</p>
       <p>Il contesto resta però difficile: listini in aumento, oltre 25.000 chiusure, un'impresa su due che fatica ad assumere personale e clienti che prenotano sempre più tardi — il 18% meno di un'ora prima. Anche l'intelligenza artificiale entra nei locali: le imprese che la usano sono passate dal 16,4% al 29,5%.</p>
-      <p class="nota"><b>Nota del docente:</b> per chi lavora in sala e in cucina è una lezione di realtà. Tecnica sì, ma anche lettura del mercato: chi sa costruire un abbinamento analcolico d'autore vale quanto chi sa decantare.</p>
       <p class="fonte">Fonte: Bookline, «Tendenze ristorazione e food trend 2027 in Italia» (dati FIPE, Istat, TheFork, NielsenIQ) — <a href="https://bookline.ai/it/blog/tendenze-ristorazione-2027" target="_blank" rel="noopener">bookline.ai</a>. Articolo riscritto in forma originale.</p>
     </article>
 
@@ -199,7 +177,7 @@ footer{margin-top:42px;border-top:1.5px dashed #b9bfae;padding-top:16px;color:va
     </section>
 
     <footer>
-      <p>Anteprima del blog <strong>Academy</strong> — destinazione prevista: GitHub <code>accademiadelgusto/academy</code>. Ritmo concordato: <strong>3 articoli al giorno</strong>, sempre con approvazione del docente prima della pubblicazione.</p>
+      <p><strong>Academy</strong> — Prof. Cristian Isola Casagrande</p>
     </footer>
   </main>
   </div>
